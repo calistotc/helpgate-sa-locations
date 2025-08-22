@@ -2,6 +2,8 @@
 
 A comprehensive, enhanced database of South African cities, towns, townships, and suburbs optimized for the HelpGate missing persons platform.
 
+> **🌍 Public Repository**: This database is freely available for any South African location-based application under the MIT license.
+
 ## 📊 Database Statistics
 
 - **Total Locations**: 12,669
